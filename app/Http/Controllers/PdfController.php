@@ -9,7 +9,7 @@ class PdfController extends Controller
     public function sertifikat()
     {
         $data = [
-            'nama' => 'Nazlatul Khoiriyah',
+            'nama' => 'Edgina Cybil',
             'jabatan' => 'Wakil Ketua Pelaksana',
             'tanggal' => '18 Oktober 2025'
         ];
